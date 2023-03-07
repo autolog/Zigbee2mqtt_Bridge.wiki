@@ -58,13 +58,14 @@ Navigate to the Settings (main tab) > MQTT (secondary tab):
 
 ![img_zigbee2mqtt_settings_mqtt](https://github.com/autolog/Zigbee2mqtt_Bridge/blob/main/wiki_images/img_zigbee2mqtt_settings_mqtt.png)
 
+
 Complete the details for the connection to MQTT.
 
-<div align="left"><img src="./images/img_important.png" alt="Hubitat Plugin for Indigo Logo"></div>
+<div align="left"><img src="https://github.com/autolog/Zigbee2mqtt_Bridge/blob/main/wiki_images/img_important.png" alt="Hubitat Plugin for Indigo Logo"></div>
 
 In order for the plugin to work, the **Include device information** (at the bottom of the MQTT tab) needs to be set as it uses this information to discover the properties of the Zigbee devices so that it can determine how to support them.
 
-<div align="left"><img src="./images/img_zigbee2mqtt_settings_mqtt_include_device_info.png" alt="Hubitat Plugin for Indigo Logo"></div>
+<div align="left"><img src="https://github.com/autolog/Zigbee2mqtt_Bridge/blob/main/wiki_images/img_zigbee2mqtt_settings_mqtt_include_device_info.png" alt="Hubitat Plugin for Indigo Logo"></div>
 
 ---
 
@@ -78,7 +79,7 @@ You will then be presented with the plugin configuration dialogue:![img_plugin_c
 
 Select the logging level, normally *Informational Messages*. If you want to be able to view the messages sent and received from the MQTT broker, you have to select *MQTT Topic Logging Messages*. The devices for which messages are to be logged are selected by editing the device settings of  the Coordinator device (see Coordinator Device in the Devices section).
 
-<div align="left"><img src="./images/img_important.png" alt="Hubitat Plugin for Indigo Logo"></div>
+<div align="left"><img src="https://github.com/autolog/Zigbee2mqtt_Bridge/blob/main/wiki_images/img_important.png" alt="Hubitat Plugin for Indigo Logo"></div>
 
 Once the the plugin is installed, the first device to create is the Coordinator device (see Coordinator Device in the Devices section).
 
