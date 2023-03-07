@@ -3,11 +3,11 @@
 These are the elements  the structure of how the Indigo  Zigbee2mqtt Bridge Plugin works with Zigbee2mqtt. There are six elements required:
 
 1. [MQTT Broker](#mqtt-broker)
-2. [Zigbee Dongle](zigbee-dongle)
-3. [Zigbee2mqtt](zigbee2mqtt)
-4. [Zigbee2mqtt Bridge Plugin](zigbee2mqtt-bridge-plugin)
-5. [Zigbee Devices](zigbee-devices)
-6. [MQTT Explorer](mqtt-explorer)
+2. [Zigbee Dongle](#zigbee-dongle)
+3. [Zigbee2mqtt](#zigbee2mqtt)
+4. [Zigbee2mqtt Bridge Plugin](#zigbee2mqtt-bridge-plugin)
+5. [Zigbee Devices](#zigbee-devices)
+6. [MQTT Explorer](#mqtt-explorer)
 
 ---
 
