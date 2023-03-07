@@ -17,9 +17,9 @@ An MQTT broker is required by the plugin and Zigbee2mqtt (implied by its name !)
 
 There are numerous MQTT Brokers available but two common ones in use by Indigo users are Mosquitto and the MQTT Broker plugin by Joe (aka @FlyingDiver) on the Indigo forums. 
 
-Information about the Mosquitto Broker is here: setup link
+Information about the Mosquitto Broker is here: [Eclipse Mosquitto™](https://mosquitto.org)
 
-Information about the Indigo MQTT Broker plugin is here: setup link
+Information about the Indigo MQTT Broker plugin is here: [MQTT Broker](https://www.indigodomo.com/pluginstore/260/)
 
 ---
 
