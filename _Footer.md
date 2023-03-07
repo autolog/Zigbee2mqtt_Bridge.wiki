@@ -1,0 +1,1 @@
+Help available in the Indigo forum: [Zigbee2mqtt Bridge plugin](https://forums.indigodomo.com/viewforum.php) :smiley:
