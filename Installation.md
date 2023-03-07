@@ -32,7 +32,7 @@ There are some recommended dongles (aka adapters) on the Zigbee2mqtt website [he
 Users involved in the plugin beta testing have tended to use the following which have the advantage of being Pre-flashed with Z-Stack 3.x.0 coordinator firmware which is required for Zigbee2mqtt.
 
 - [SONOFF Universal Zigbee 3.0 USB Dongle Plus](https://www.amazon.co.uk/SONOFF-Universal-Gateway-Antenna-Assistant/dp/B09KXTCMSC) UK
-- [SONOFF Universal Zigbee 3.0 USB Dongle Plus](SONOFF Universal Zigbee 3.0 USB Dongle Plus) USA
+- [SONOFF Universal Zigbee 3.0 USB Dongle Plus](https://www.amazon.com/SONOFF-Gateway-Universal-Assistant-Wireless/dp/B09KXTCMSC) USA
 - [2 x SONOFF Universal Zigbee 3.0 USB Dongle Plus](https://www.amazon.com/SONOFF-Gateway-Universal-Assistant-Wireless/dp/B0BFHBPW4C) USA
 
 The firmware on the dongles can be kept up-to-date by flashing an update. With the above dongles, it can be comparatively easily done via a Python script that will run on a Mac. Details of how to do this (with disclaimer) are here: TODO: setup link
