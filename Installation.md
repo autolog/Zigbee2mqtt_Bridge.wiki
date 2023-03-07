@@ -56,7 +56,7 @@ Once Zigbee2mqtt is installed it needs to be configured to work with MQTT and th
 
 It is recommended to use the Zigbee2mqtt Frontend (web UI). Details about this are here: [Frontend](https://www.zigbee2mqtt.io/guide/configuration/frontend.html)
 
-The zigbee2mqtt configuration.yaml file has to be edited and the option **frontend: true** has to be set.
+The zigbee2mqtt **configuration.yaml** file has to be edited and the option **frontend: true** has to be set.
 
 Once this is done, it is now easiest to use the Zigbee2mqtt Web UI (normally accessible by going to http://{IP ADDRESS OF DEVICE WHERE ZIGBEE2MQTT INSTALLED}:8080 (that is unless it has been chenged in the configuration file.
 
