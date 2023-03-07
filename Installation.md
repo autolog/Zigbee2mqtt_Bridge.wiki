@@ -54,7 +54,7 @@ There are knowledgeable users who can offer you support via the Indigo forums: [
 
 Once Zigbee2mqtt is installed it needs to be configured to work with MQTT and the plugin.
 
-It is recommended to use the Zigbee2mqtt Front end (web UI). Details about this are here: (Frontend)[https://www.zigbee2mqtt.io/guide/configuration/frontend.html]
+It is recommended to use the Zigbee2mqtt Front end (web UI). Details about this are here: [Frontend](https://www.zigbee2mqtt.io/guide/configuration/frontend.html)
 
 The zigbee2mqtt configuration.yaml file has to be edited and the option **frontend: true** has to be set.
 
