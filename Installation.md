@@ -50,7 +50,7 @@ Full details of the Zigbee2mqtt can be found here: [Zigbee2mqtt Information](htt
 
 The install of Zigbee2MQTT is outside of the scope of this plugin documentation. However, users involved in the plugin beta testing of this plugin have successfully run Zigbee2mqtt on a Raspberry Pi and in a Python VENV (virtual Environment) on an Apple Mac (both Intel and Apple Silicon). See [Zigbee2mqtt Installation](https://www.zigbee2mqtt.io/guide/installation/).
 
-There are knowledgeable users who can offer you support via the Indigo forums: [Zigbee2mqtt Installation Help(https://forums.indigodomo.com/viewtopic.php?f=386&t=26967)
+There are knowledgeable users who can offer you support via the Indigo forums: [Zigbee2mqtt Installation Help](https://forums.indigodomo.com/viewtopic.php?f=386&t=26967)
 
 Once Zigbee2mqtt is installed it needs to be configured to work with MQTT and the plugin. The easiest way to do this is to use the Zigbee2mqtt Web UI (normally accessible by going to http://{IP ADDRESS OF DEVICE WHERE ZIGBEE2MQTT INSTALLED}: 8080.
 
