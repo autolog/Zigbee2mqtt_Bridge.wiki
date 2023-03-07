@@ -46,9 +46,9 @@ It bridges events and allows you to control your Zigbee devices via MQTT.
 
 Zigbee2mqtt is open source and runs on a lot of different hardware platforms.
 
-Full details of the Zigbee2mqtt can be found here: [Zigbee2mqtt](https://www.zigbee2mqtt.io] "Zigbee2mqtt Information")
+Full details of the Zigbee2mqtt can be found here: [Zigbee2mqtt](https://www.zigbee2mqtt.io) "Zigbee2mqtt Information")
 
-The install of Zigbee2MQTT is outside of the scope of this plugin documentation. However, users involved in the plugin beta testing of this plugin have successfully run Zigbee2mqtt on a Raspberry Pi and in a Python VENV (virtual Environment) on an Apple Mac (both Intel and Apple Silicon). See  [Zigbee2mqtt Installation](https://www.zigbee2mqtt.io/guide/installation/] "Zigbee2mqtt Installation").
+The install of Zigbee2MQTT is outside of the scope of this plugin documentation. However, users involved in the plugin beta testing of this plugin have successfully run Zigbee2mqtt on a Raspberry Pi and in a Python VENV (virtual Environment) on an Apple Mac (both Intel and Apple Silicon). See  [Zigbee2mqtt Installation](https://www.zigbee2mqtt.io/guide/installation/) "Zigbee2mqtt Installation").
 
 There are knowledgeable users who can offer you support via the Indigo forums:  [Zigbee2mqtt Installation Help](https://forums.indigodomo.com/viewtopic.php?f=386&t=26967 "Zigbee2mqtt Installation Help")
 
