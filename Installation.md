@@ -56,7 +56,7 @@ Once Zigbee2mqtt is installed it needs to be configured to work with MQTT and th
 
 Navigate to the Settings (main tab) > MQTT (secondary tab):
 
-![img_zigbee2mqtt_settings_mqtt](https://github.com/autolog/Zigbee2mqtt_Bridge/blob/main/wiki_images/img_zigbee2mqtt_settings_mqtt-8027781.png)
+![img_zigbee2mqtt_settings_mqtt](https://github.com/autolog/Zigbee2mqtt_Bridge/blob/main/wiki_images/img_zigbee2mqtt_settings_mqtt.png)
 
 Complete the details for the connection to MQTT.
 
