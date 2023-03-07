@@ -2,7 +2,7 @@
 
 ### [Home](https://github.com/autolog/Zigbee2mqtt_Bridge/wiki/)  
 
-### [Prerequisites and Installation](https://github.com/autolog/Zigbee2mqtt_Bridge/wiki//Installation) 
+### [Prerequisites and Installation](https://github.com/autolog/Zigbee2mqtt_Bridge/wiki/Installation) 
 
 ### [Devices](https://github.com/autolog/Zigbee2mqtt_Bridge/wiki/Devices) 
 
