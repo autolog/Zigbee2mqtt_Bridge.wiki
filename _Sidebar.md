@@ -21,7 +21,7 @@
 
 * [Zigbee Group Device](https://github.com/autolog/Zigbee2mqtt_Bridge/wiki/Devices#zigbee-group-device) 
     * [ZG Overview](https://github.com/autolog/Zigbee2mqtt_Bridge/wiki/Devices#zg-overview)
-    * [ZG Zigbee Group Dimmer](https://github.com/autolog/Zigbee2mqtt_Bridge/wiki/Devices#zg-group-dimmer)
+    * [ZG Zigbee Group Dimmer](https://github.com/autolog/Zigbee2mqtt_Bridge/wiki/Devices#zg-zigbee-group-dimmer)
     * [ZG Zigbee Group Relay](https://github.com/autolog/Zigbee2mqtt_Bridge/wiki/Devices#zg-zigbee-group-relay)
 
 ### [Actions](https://github.com/autolog/Zigbee2mqtt_Bridge/wiki/Actions)
