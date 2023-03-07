@@ -1,5 +1,5 @@
 [//]: #  "Note that GitHub Wikis will not support custom CSS, so we need to use the deprecated align tag"
-<div align="center"><img src="wiki_images/img_wiki_home_page_banner.png" alt="Hubitat Plugin for Indigo Logo"></div>  
+<div align="center"><img src="[wiki_images/img_wiki_home_page_banner.png](https://github.com/autolog/Zigbee2mqtt_Bridge/blob/main/wiki_images/icon.png)" alt="Hubitat Plugin for Indigo Logo"></div>  
 
 Welcome to the Zigbee2mqtt Bridge wiki!
 
