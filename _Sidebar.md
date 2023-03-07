@@ -2,7 +2,7 @@
 
 ### [Home](ome.md)  
 
-### [Prerequisites and Installation](Installation.md) 
+### [Prerequisites and Installation](./Installation.md) 
 
 ### [Devices](Devices.md) 
 
