@@ -52,7 +52,15 @@ The install of Zigbee2MQTT is outside of the scope of this plugin documentation.
 
 There are knowledgeable users who can offer you support via the Indigo forums: [Zigbee2mqtt Installation Help](https://forums.indigodomo.com/viewtopic.php?f=386&t=26967)
 
-Once Zigbee2mqtt is installed it needs to be configured to work with MQTT and the plugin. The easiest way to do this is to use the Zigbee2mqtt Web UI (normally accessible by going to http://{IP ADDRESS OF DEVICE WHERE ZIGBEE2MQTT INSTALLED}: 8080.
+Once Zigbee2mqtt is installed it needs to be configured to work with MQTT and the plugin.
+
+It is recommended to use the Zigbee2mqtt Front end (web UI). Details about this are here: (Frontend)[https://www.zigbee2mqtt.io/guide/configuration/frontend.html]
+
+The zigbee2mqtt configuration.yaml file has to be edited and the option **frontend: true** has to be set.
+
+Once this is done, it is now easiest to use the Zigbee2mqtt Web UI (normally accessible by going to http://{IP ADDRESS OF DEVICE WHERE ZIGBEE2MQTT INSTALLED}:8080 (that is unless it has been chenged in the configuration file.
+
+**Note**: For a Python Vens install on a Mac, the configuration file is here: _/opt/zigbee2mqtt/data/configuration.yaml_
 
 Navigate to the Settings (main tab) > MQTT (secondary tab):
 
