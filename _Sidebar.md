@@ -1,4 +1,4 @@
-<div align="left"><img src="https://github.com/autolog/Zigbee2mqtt_Bridge_Bridge/blob/main/wiki_images/icon.png" alt="Zigbee Bridge Plugin for Indigo Icon"></div>
+<div align="left"><img src="https://github.com/autolog/Zigbee2mqtt_Bridge/blob/main/wiki_images/icon.png" alt="Zigbee Bridge Plugin for Indigo Icon"></div>
 
 ### [Home](https://github.com/autolog/Zigbee2mqtt_Bridge/wiki)  
 
