@@ -3,7 +3,7 @@
 
 Welcome to the Zigbee2mqtt Bridge wiki!
 
-The Zigbee2mqtt Bridge Plugin for Indigo allows users to connect Zigbee devices (managed by Zigbee2mqttto) to Indigo via MQTT.
+The Zigbee2mqtt Bridge Plugin for Indigo allows users to connect Zigbee devices (managed by Zigbee2mqtt) to Indigo via MQTT.
 
 The plugin provides a bridge that makes it possible to control Indigo devices created by the plugin from Zigbee devices and vice-versa. For example, with this plugin, you can reflect state changes in a Zigbee device in an associated Indigo device. Similarly, you can use Indigo UI controls and actions to control Zigbee devices.
 
